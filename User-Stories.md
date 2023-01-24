@@ -73,6 +73,13 @@
       * So that when I realize my pin was horribly created, I can easily remove it.
 
 ## Boards
+
+### View Boards
+* As a logged in user, I want to be able to view new boards.
+  * When I'm on the '/user/:id' page:
+    * I can view my boards.
+      * So that I can see all my boards in one place.
+
 ### Create Boards
 * As a logged in user, I want to be able to post new boards.
   * When I'm on the '/user/:id' page:
