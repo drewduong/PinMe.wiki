@@ -1,5 +1,8 @@
 ## Discover Page
-![PinMe Home](https://user-images.githubusercontent.com/105185556/214451454-fb6b7270-f7cf-4318-ac87-9daac04810fc.png)
+![PinMe Home (1)](https://user-images.githubusercontent.com/105185556/214617527-79334493-c7df-48f4-83a8-4f7e22ea8321.png)
 
 ## User Profile
 ![Navbar remains the same across all pages](https://user-images.githubusercontent.com/105185556/214451484-f3c60d3a-0a3f-4abb-a55f-1e30a9c85074.png)
+
+## My Boards
+![Navbar remains the same across all static sites](https://user-images.githubusercontent.com/105185556/214618852-278e7ba5-e9ae-40aa-8dcb-035a3d356773.png)
